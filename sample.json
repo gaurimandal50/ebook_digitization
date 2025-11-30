@@ -1,0 +1,47 @@
+{
+    "Title" :"principles of physics",
+    "Topics" : [
+                    { "Title" : "preface" },
+                    { "Title" : "acknowledgement"  },
+                    { "Title" : "table of content" },
+                    {
+                        "Title" : "part 1",
+                        "Topics" : [
+                                        {"Title" : "chapter 1"},
+                                        {"Title" : "chapter 2"},
+                                        {"Title" : "chapter 3"}
+                                   ]
+                    },
+                    {
+                        "Title" : "part 2",
+                        "Topics" : [
+                                        {"Title" : "chapter 4"},
+                                        {"Title" : "chapter 5"},
+                                        {"Title" : "chapter 6"},
+                                        {"Title" : "chapter 7"}
+                                   ]
+                     },
+                     {
+                         "Title" : "part 3",
+                         "Topics" : [
+                                        {"Title" : "chapter 8"},
+                                        {"Title" : "chapter 9"},
+                                        {"Title" : "chapter 10"},
+                                        {"Title" : "chapter 11"}
+                                    ]
+                     },
+                     {
+                        "Title" : "part 4",
+                        "Topics" : [
+                                        {"Title" : "chapter 12"},
+                                        {"Title" : "chapter 13"},
+                                        {"Title" : "chapter 14"},
+                                        {"Title" : "chapter 15"}
+                                   ]
+                     },
+                     {"Title" : "appendix i"},
+                     {"Title" : "appendix ii"},
+                     {"Title" : "appendix iii"}
+               ]
+}
+
